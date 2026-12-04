@@ -1,0 +1,6 @@
+{
+  "name": "SIMAS MAN 2 Kota Makassar",
+  "description": "Dasbor interaktif real-time manajemen data siswa, sinkronisasi master CSV otomatis, dan absensi kehadiran berbasis pemindaian kode QR per kelas untuk MAN 2 Kota Makassar.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
